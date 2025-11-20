@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="card-container">
+    {% for article in articles %}
+    <div class="card">
+        <img src="{{ article.image.url }}" width="120">  
+        <h3>{{ article.title }}</h3>
+        <p>{{ article.description }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
